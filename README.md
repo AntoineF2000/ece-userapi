@@ -6,6 +6,7 @@ It is a basic NodeJS web application exposing REST API that creates and stores u
 
 1. Start a web server
 2. Create a user
+3. Get a user by username
 
 ## Installation
 
@@ -50,6 +51,20 @@ It will output:
 
 ```
 {"status":"success","msg":"OK"}
+```
+
+3. Get a user
+
+Send a GET request using terminal:
+
+```bash
+curl http://localhost:3000/user/sergkudinov
+```
+
+It will output:
+
+```
+{"status":"success","msg":{"firstname":"sergei","lastname":"kudinov"}}
 ```
 
 Another way to test your REST API is to use [Postman](https://www.postman.com/).
